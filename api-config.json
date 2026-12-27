@@ -1,0 +1,7 @@
+{
+  "apiUrl": "https://negotiation-settings-transmitted-usb.trycloudflare.com",
+  "fallbackApiUrls": [
+    "https://svh4l3-ip-188-230-209-192.tunnelmole.net",
+    "https://6a002475ac6e07.app.lhr.life"
+  ]
+}
