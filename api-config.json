@@ -1,6 +1,7 @@
 {
-  "apiUrl": "https://pplcgt-ip-188-230-209-192.tunnelmole.net",
+  "apiUrl": "https://drink-pull-grant-hearing.trycloudflare.com",
   "fallbackApiUrls": [
-    "https://b495d88f982e89.app.lhr.life"
+    "https://zzu0lu-ip-188-230-209-192.tunnelmole.net",
+    "https://242897b6ce55dc.app.lhr.life"
   ]
 }
